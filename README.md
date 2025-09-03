@@ -36,7 +36,7 @@ fastapi dev
 
 ## React Admin + FastAPI + SQLModel
 
-Create a CRUD (Create, Read, Update, Delete) application where folks that submit a contact form get entered in the database.
+Create a CRUD (Create, Read, Update, Delete) application where folks that submit a contact form get entered in the database. The database can just be a sqlite file database (`.db` or `.sqlite3`). This project structure mimics projects that you'll be working with.
 
 ### React Admin
 
